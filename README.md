@@ -1,4 +1,4 @@
-## Hello there 🤖⚔️
+## Hello there <img src="./lightsaber.svg" width="40" height="40" align="absmiddle" alt="Obi-Wan's Blue Lightsaber" />
 
 #### Victor Balaban 👋 
 Turning *"this will only take an hour"* into full open-source repositories, evidence below:
