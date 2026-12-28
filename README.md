@@ -36,7 +36,7 @@ Turning *"this will only take an hour"* into full open-source repositories, evid
     </td>
     <td>
       <strong>Visual Diff Detector</strong><br>
-      Compare images instantly with pixel-level diffs computed directly in your browser via WebAssembly for maximum speed and privacy.<br><br>
+      Pixel-level image comparison with zero uploads. Both images stay in your browser and are diffed locally for maximum speed and privacy.<br><br>
       <a href="https://github.com/victorbalaban/visual-diff-detector">Repository</a> · <a href="https://victorbalaban.github.io/visual-diff-detector/">Live Site</a>
     </td>
   </tr>
